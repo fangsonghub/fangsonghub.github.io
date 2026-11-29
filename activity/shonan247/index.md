@@ -7,7 +7,7 @@ headline: Advances in Distributed Quantum Computing, Quantum Learning and Crypto
 subtitle: November 30 – December 4, 2026 &middot Shonan Village Center, Japan
 event_data: shonan247
 permalink: /activity/shonan247/
-modified: <2026-11-13>
+modified: <2026-11-30>
 ---
 
 * Table of Contents

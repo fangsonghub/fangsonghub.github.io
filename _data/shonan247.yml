@@ -122,7 +122,7 @@ schedule:
         - { talk: magniez, part: "II" }
         - { talk: chia }
         - { talk: yamada }
-        - { text: "Ad hoc talks", kind: plain }
+        - { text: hasegawa }
 
     - time: "10:30–11:00"
       cells:
@@ -355,6 +355,13 @@ talks:
     abstract:
       - >-
         This chapter explores the common reference distribution (CRD) model, a fully classical framework that bridges the gap between traditional cryptographic models and their quantum counterparts like the CRQS and CHRS models. The CRD model introduces a secret key to generate efficiently preparable classical mixed states, which are distributed to all parties. By restricting adversaries to a bounded number of samples, the model achieves information-theoretic security for foundational cryptographic primitives such as bit commitments, one-time signatures, non-interactive zero-knowledge (NIZK) proofs, and key agreement protocols. The chapter presents two variants of the CRD model: the bounded CRD (bCRD) model, where security holds against adversaries with limited samples, and the unbounded CRD (ubCRD) model, which requires security against adversaries with polynomial access. The text details constructions for these primitives, highlighting their statistical security guarantees and efficiency trade-offs. Notably, the chapter demonstrates that while the bCRD model enables unconditional security, the communication complexity of certain primitives, such as bit commitments and signatures, grows linearly with the sample bound. This contrasts with quantum models like the CRQS, where similar primitives can achieve security with constant communication complexity. The chapter also explores the relationship between the CRD and CRQS models, showing that CRD-based protocols can be generically lifted to the CRQS model, further bridging classical and quantum cryptographic techniques. Additionally, the text discusses the limitations of the CRD model, including the necessity of one-way functions for certain constructions in the unbounded setting. The chapter concludes with open questions and future research directions, such as the feasibility of other cryptographic primitives in the CRD model and the potential for separations between classical and quantum cryptographic models. Through a detailed analysis of linear-algebraic techniques and security proofs, the chapter provides a comprehensive overview of the CRD model's capabilities and its role in advancing classical cryptography.
+
+  di:
+    speaker: Atsuya Hasegawa
+    affiliation: Nagoya University
+    title: "Scrambling leads to entanglement cost in NLQC"
+    abstract:
+      - >- In a non-local quantum computation (NLQC), shared entanglement along with a single simultaneous round of quantum communication is used to implement a joint channel. NLQC has many applications, most of which benefit from an understanding of lower bounds on the entanglement needed to implement a given channel as an NLQC. However, the properties of a channel that lead to it having an entanglement cost in NLQC have remained unclear, with most lower bounds only applying to specially constructed examples. Here, we give a new lower bound technique for unitaries based on scrambling: we find that a unitary has zero entanglement cost if and only if it does not scramble. Further, we find that the tripartite mutual information, an entropic object that quantifies the degree of scrambling, provides a quantitative lower bound on entanglement cost in NLQC. This is the first known lower bound on entanglement cost for unitaries in NLQC which is faithful. Our results also relate scrambling and NLQC for the first time. Leveraging the faithful scrambling based bound, we then show that the controllable correlation, an earlier studied quantity, is also a faithful lower bound, resolving an earlier conjecture of Cleve and May.
 
 # ============================================================
 # Participants
