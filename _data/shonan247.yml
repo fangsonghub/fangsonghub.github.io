@@ -122,7 +122,7 @@ schedule:
         - { talk: magniez, part: "II" }
         - { talk: chia }
         - { talk: yamada }
-        - { text: hasegawa }
+        - { talk: hasegawa }
 
     - time: "10:30–11:00"
       cells:
