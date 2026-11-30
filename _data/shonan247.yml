@@ -138,7 +138,7 @@ schedule:
 
     - time: "12:00–14:00"
       cells:
-        - { text: "Lunch<br>(group photo)", kind: social }
+        - { text: "(group photo)<br>Lunch", kind: social }
         - { text: "Lunch", kind: social }
         - { text: "Lunch", kind: social }
         - { text: "Lunch", kind: social }
