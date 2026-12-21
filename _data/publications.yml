@@ -2,6 +2,45 @@
 # Publications
 # ============================================================
 
+- title: "Blind Unforgeability implies Plus-One Unforgeability"
+  type: manuscript
+  authors: "Mehil Agarwal, Calliope S. Reimann, Fang Song"
+  year: 2026
+  venue:
+    name: "In submission"
+  links:
+    arxiv: https://arxiv.org/abs/2610.00517
+    press:
+      - name: "Primary"
+        url: https://theprimary.com/science/2026-12-15/quantum-cryptography-blind-unforgeability-proof
+
+- title: "Noisy Quantum Query Complexity via Fractional Block Sensitivity"
+  type: manuscript
+  authors: "Mehil Agarwal, Shravas Rao, Fang Song"
+  year: 2026
+  venue:
+    name: "In submission"
+  links:
+    arxiv: https://arxiv.org/abs/2610.00506
+
+- title: "A Tale of Two Walks: From Kac to KMP and Back"
+  type: manuscript
+  authors: "Qian Chen, Jingcheng Liu, Minglong Qin, Leonard J. Schulman, Fang Song, Penghui Yao, Mingnan Zhao"
+  year: 2026
+  venue:
+    name: "In submission"
+  links:
+    arxiv: https://arxiv.org/abs/2609.38044
+
+- title: "Rapid Mixing of Parallel Kac's Walk: From Spheres to Stiefel Manifolds"
+  type: manuscript
+  authors: "Qian Chen, Minglong Qin, Fang Song, Penghui Yao, Mingnan Zhao"
+  year: 2026
+  venue:
+    name: "Preprint"
+  links:
+    arxiv: https://arxiv.org/abs/2609.37999
+    
 - title: "Parallel Kac's Walk Generates PRU"
   authors: "Chuhan Lu, Minglong Qin, Fang Song, Penghui Yao, Mingnan Zhao"
   year: 2026
@@ -28,6 +67,7 @@
 #  links:
 #    doi: https://doi.org/10.1137/24M170990X
 #    
+
 - title: "A Cryptographic Perspective on the Verifiability of Quantum Advantage"
   authors: "Nai-Hui Chia, Honghao Fu, Fang Song, Penghui Yao"
   year: 2025
@@ -397,4 +437,8 @@
   venue:
     name: "CACR Tech Report, CACR2015-12"
     url: http://cacr.uwaterloo.ca/techreports/2015/cacr2015-12.pdf
-  note: "Poster at QIP'16. Mentioned in 'A Tricky Path to Quantum-Safe Encryption', Quanta Magazine, Sept 2015."
+  note: "Poster at QIP'16."
+  links:
+    press:
+      - name: "Quanta Magazine"
+        url: https://www.quantamagazine.org/quantum-secure-cryptography-crosses-red-line-20150908/
