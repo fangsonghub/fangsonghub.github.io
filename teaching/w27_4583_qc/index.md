@@ -8,7 +8,7 @@ permalink: /teaching/w27_4583_qc/
 instructor: "Prof. [Fang Song](/)"
 email: fsong@pdx.edu
 email_prefix: w27-4583
-lectures: "xx xx–xx @ xx"
+lectures: "TuTh 9:00–10:40 @ EB 95"
 office_hours: "x xx–xx @ FAB 120-25, and by appointment"
 syllabus: /teaching/w27_4583_qc/w27_4583_qc_syllabus.pdf
 overview: >
@@ -26,6 +26,6 @@ prereq: >
 textbook: >
   See the [Resource page]({{ site.url }}/teaching/w27_4583_qc/resource/) for
   recommended references and additional materials.
-modified: <2027-01-01>
+modified: <2026-12-21>
 ---
 {% include course_about.html %}
