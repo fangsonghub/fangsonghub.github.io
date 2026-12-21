@@ -70,9 +70,9 @@
 	    <div class="pub-authors">{% include author_links.html authors=pub.authors %}</div>
 	    <div class="pub-venue">
 		{% if pub.venue.url %}
-		<a href="{{ pub.venue.url }}" target="_blank"><em>{{ pub.venue.name }}</em></a>
+		<a href="{{ pub.venue.url }}" target="_blank"><em>{{ pub.venue.name }}</em></a>, {{ pub.year }}
 		{% else %}
-		<em>{{ pub.venue.name }}</em>
+		<em>{{ pub.venue.name }}</em>, {{ pub.year }}
 		{% endif %}
 	    </div>
 	    {% if pub.note %}
