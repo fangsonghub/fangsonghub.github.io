@@ -1,4 +1,4 @@
-{% assign pubs = site.data.publications | where_exp: "p", "p.type != 'manuscript' and p.type != 'archive'" | sort: "year" | reverse %}
+{% assign pubs = site.data.publications | where_exp: "p", "p.type != 'manuscript'" | where_exp: "p", "p.type != 'archive'" | sort: "year" | reverse %}
 {% assign manuscripts = site.data.publications | where: "type", "manuscript" | sort: "year" | reverse %}
 {% assign archive = site.data.publications | where: "type", "archive" | sort: "year" | reverse %}
 {% assign years = pubs | map: "year" | uniq %}
