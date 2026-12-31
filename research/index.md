@@ -3,7 +3,7 @@ layout: page
 title: Research
 excerpt:
 section: research
-modified: <2026-12-21>
+modified: <2026-12-31>
 ---
 
 {% comment %}
