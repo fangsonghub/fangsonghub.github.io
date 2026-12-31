@@ -421,7 +421,7 @@
 # Other Manuscripts
 # ============================================================
 - title: "Early Days Following Grover's Quantum Search Algorithm"
-  type: manuscript
+  type: archive
   authors: "Fang Song"
   year: 2017
   venue:
@@ -431,7 +431,7 @@
     arxiv: https://arxiv.org/abs/1709.01236
 
 - title: "On the Quantum Attacks Against Schemes Relying on the Hardness of Finding a Short Generator of an Ideal in Q(zeta_{p^n})"
-  type: manuscript
+  type: archive
   authors: "Jean-François Biasse, Fang Song"
   year: 2015
   venue:
